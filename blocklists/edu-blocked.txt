@@ -7,4 +7,5 @@
 #
 # Category-wide blocking (games/chat/social/media/adult/evasion) comes from
 # the StevenBlack + UT1 lists configured in the consumer — this file is for
-# one-off additions those categories miss.edu-blocklist-canary.example.com
+# one-off additions those categories miss.
+edu-blocklist-canary.example.com
