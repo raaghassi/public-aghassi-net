@@ -1,0 +1,8 @@
+# edu-allowed.txt — custom DNS allowlist for the EDU device policy.
+# Consumed by Technitium Advanced Blocking (edu group) by raw URL; see
+# repo README for the URL contract.
+#
+# Format: one domain per line, no scheme, no wildcards; '#' starts a
+# comment. An entry here wins over every block source (categories and
+# edu-blocked.txt alike) — use it to rescue a domain a category list
+# catches.
