@@ -21,11 +21,12 @@ at their next refresh.
 
 - `blocklists/edu-blocked.txt` — custom DNS blocklist for the EDU device
   policy, consumed by Technitium's Advanced Blocking app alongside its
-  category lists (StevenBlack, UT1). Plain domain-per-line format;
-  `#` comments allowed. Blocking a domain also blocks its subdomains.
+  UT1 category lists. Plain domain-per-line format; `#` comments allowed.
+  Blocking a domain also blocks its subdomains.
 - `blocklists/edu-allowed.txt` — custom DNS allowlist for the same policy.
-  Same format. Allow entries win over every block source, so this is the
-  place to rescue a domain that a category list catches.
+  Same format. Allow entries override the EDU policy's own block sources
+  (category lists + edu-blocked.txt); they do not override the consumer's
+  global baseline blocking, which is a separate engine.
 
 Refresh cadence is set by the consumer (Technitium re-downloads on its
 configured interval), so edits here take effect within that window, not

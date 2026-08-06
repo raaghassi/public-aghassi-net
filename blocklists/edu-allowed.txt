@@ -3,6 +3,7 @@
 # repo README for the URL contract.
 #
 # Format: one domain per line, no scheme, no wildcards; '#' starts a
-# comment. An entry here wins over every block source (categories and
-# edu-blocked.txt alike) — use it to rescue a domain a category list
-# catches.
+# comment. An entry here overrides the EDU policy's own block sources
+# (the category lists and edu-blocked.txt). It does NOT override the
+# consumer's global baseline blocking, which is a separate engine with
+# its own allow mechanism.
