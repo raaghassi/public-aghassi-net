@@ -24,9 +24,10 @@ at their next refresh.
   UT1 category lists. Plain domain-per-line format; `#` comments allowed.
   Blocking a domain also blocks its subdomains.
 - `blocklists/edu-allowed.txt` — custom DNS allowlist for the same policy.
-  Same format. Allow entries override the EDU policy's own block sources
-  (category lists + edu-blocked.txt); they do not override the consumer's
-  global baseline blocking, which is a separate engine.
+  Same format. An allow entry rescues an EDU-policy client from every
+  block source, including the consumer's global baseline (allow checks
+  are a union across the server's blocking engines). Clients outside the
+  EDU policy are unaffected.
 
 Refresh cadence is set by the consumer (Technitium re-downloads on its
 configured interval), so edits here take effect within that window, not

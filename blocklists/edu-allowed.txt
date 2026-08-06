@@ -3,7 +3,8 @@
 # repo README for the URL contract.
 #
 # Format: one domain per line, no scheme, no wildcards; '#' starts a
-# comment. An entry here overrides the EDU policy's own block sources
-# (the category lists and edu-blocked.txt). It does NOT override the
-# consumer's global baseline blocking, which is a separate engine with
-# its own allow mechanism.
+# comment. An entry here rescues an EDU-policy client from EVERY block
+# source — the category lists, edu-blocked.txt, AND the consumer's
+# global baseline (the DNS server's allow check is a union across its
+# blocking engines and runs before any block check). Clients outside
+# the EDU policy are unaffected by this file.
