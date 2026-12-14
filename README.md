@@ -27,7 +27,7 @@ at their next refresh.
   Same format. An allow entry rescues an EDU-policy client from every
   block source, including the consumer's global baseline (allow checks
   are a union across the server's blocking engines). Clients outside the
-  EDU policy are unaffected.
+  EDU policy are unaffected. Allowing a domain also allows its subdomains.
 
 Refresh cadence is set by the consumer (Technitium re-downloads on its
 configured interval), so edits here take effect within that window, not
