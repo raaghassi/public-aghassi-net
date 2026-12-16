@@ -19,9 +19,17 @@ at their next refresh.
 
 ## Contents
 
+- `blocklists/global-blocked.txt` — custom DNS blocklist for every client,
+  consumed by Technitium's Advanced Blocking app in every group, beside
+  its general block list. Plain domain-per-line format. `#` comments are
+  allowed. Blocking a domain also blocks its subdomains.
+- `blocklists/global-allowed.txt` — custom DNS allowlist for every client.
+  Same format. An allow entry stops every block source of the server, for
+  every client. Put an allow that only one policy needs in the file of
+  that policy. Allowing a domain also allows its subdomains.
 - `blocklists/edu-blocked.txt` — custom DNS blocklist for the EDU device
   policy, consumed by Technitium's Advanced Blocking app alongside its
-  UT1 category lists. Plain domain-per-line format; `#` comments allowed.
+  category lists. Plain domain-per-line format; `#` comments allowed.
   Blocking a domain also blocks its subdomains.
 - `blocklists/edu-allowed.txt` — custom DNS allowlist for the same policy.
   Same format. An allow entry rescues an EDU-policy client from every

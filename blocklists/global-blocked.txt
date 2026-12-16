@@ -1,0 +1,11 @@
+# global-blocked.txt — custom DNS blocklist for every client.
+# Consumed by Technitium Advanced Blocking (every group) by raw URL. See
+# the repo README for the URL contract.
+#
+# Format: one domain per line, no scheme, no wildcards. '#' starts a
+# comment. Subdomains of a listed domain are blocked too.
+#
+# The general block list of the consumer applies to every client. This
+# file is for one-off additions that list misses. Put a block that only
+# one policy needs in the file of that policy, for example
+# edu-blocked.txt. An allow entry for a client stops a block here.

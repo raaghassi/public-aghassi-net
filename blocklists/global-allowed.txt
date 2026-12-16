@@ -1,0 +1,11 @@
+# global-allowed.txt — custom DNS allowlist for every client.
+# Consumed by Technitium Advanced Blocking (every group) by raw URL. See
+# the repo README for the URL contract.
+#
+# Format: one domain per line, no scheme, no wildcards. '#' starts a
+# comment. Subdomains of a listed domain are allowed too.
+#
+# An entry here stops every block source of the server for every client.
+# Put an allow that only one policy needs in the file of that policy, for
+# example edu-allowed.txt.
+spotify.com

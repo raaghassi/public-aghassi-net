@@ -10,7 +10,9 @@
 # the EDU policy are unaffected by this file. Subdomains of a listed
 # domain are allowed too.
 #
-# spotify.com is not here: the DNS server allows it for all clients.
+# spotify.com is not here. It is allowed for all clients. The servers
+# that read global-allowed.txt get it from that file. The older servers
+# hold it in their own Allowed zones.
 
 # Educational access. Each entry was tested one at a time.
 cdn.split.io
