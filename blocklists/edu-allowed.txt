@@ -19,3 +19,4 @@ cdn.split.io
 forms.gle
 googlevideo.com
 youtube.com
+sporcle.com
